@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Онлайн обучение</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #050505;
+  --dark: #0c0c0c;
+  --light: #eaeaea;
+  --gray: #9a9a9a;
+  --line: #2a2a2a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--light);
+}
+
+/* шум */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+  opacity: 0.03;
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* НАВИГАЦИЯ */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 10%;
+  background: rgba(5,5,5,0.85);
+  backdrop-filter: blur(6px);
+  display: flex;
+  gap: 30px;
+  z-index: 100;
+  border-bottom: 1px solid var(--line);
+}
+
+nav a {
+  color: var(--gray);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--light);
+}
+
+/* СЕКЦИИ */
+section {
+  padding: 160px 12%;
+}
+
+.dark {
+  background: var(--dark);
+}
+
+h1 {
+  font-size: 84px;
+  letter-spacing: -3px;
+  line-height: 0.95;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+h3 {
+  font-size: 22px;
+  margin: 30px 0 15px;
+}
+
+p {
+  max-width: 900px;
+  color: var(--gray);
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+/* списки */
+ul {
+  max-width: 900px;
+  list-style: none;
+  margin-top: 20px;
+}
+
+li {
+  padding-left: 18px;
+  margin-bottom: 14px;
+  position: relative;
+  color: var(--gray);
+}
+
+li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--light);
+}
+
+/* изображения */
+.section-image {
+  margin: 60px 0;
+  max-width: 1100px;
+}
+
+.section-image img {
+  width: 100%;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  display: block;
+}
+
+.section-image figcaption {
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--gray);
+}
+
+/* разделитель */
+.divider {
+  height: 1px;
+  background: var(--line);
+  margin: 80px 0;
+}
+
+footer {
+  padding: 80px;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#intro">Введение</a>
+  <a href="#history">История развития</a>
+  <a href="#tech">Современные технологии</a>
+  <a href="#proscons">Преимущества и недостатки</a>
+  <a href="#conclusion">Вывод</a>
+</nav>
+
+<section id="intro">
+  <h1>ОНЛАЙН<br>ОБУЧЕНИЕ</h1>
+
+  <figure class="section-image">
+    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644" alt="Онлайн обучение">
+    <figcaption>Современные цифровые форматы обучения</figcaption>
+  </figure>
+
+  <p>
+    Онлайн обучение является одним из наиболее значимых направлений развития современной системы образования.
+    В условиях цифровизации общества и активного внедрения информационных технологий данный формат обучения
+    становится все более востребованным.
+  </p>
+
+  <p>
+    Развитие онлайн обучения связано с изменением подходов к получению знаний, расширением доступа
+    к образовательным ресурсам и формированием новой образовательной среды.
+  </p>
+</section>
+
+<section id="history" class="dark">
+  <h2>История и развитие дистанционного образования</h2>
+
+  <figure class="section-image">
+    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b" alt="История дистанционного обучения">
+    <figcaption>Эволюция дистанционного образования</figcaption>
+  </figure>
+
+  <p>
+    История дистанционного образования насчитывает более ста лет. Первые формы обучения вне аудитории
+    появились задолго до интернета и цифровых платформ.
+  </p>
+
+  <p>
+    В XIX веке дистанционное обучение реализовывалось в форме заочного образования по почте.
+    В XX веке появились радио- и видеокурсы, а затем компьютерные обучающие системы.
+  </p>
+
+  <p>
+    С 1990-х годов дистанционное образование трансформировалось в онлайн обучение,
+    основанное на использовании интернета и цифровых технологий.
+  </p>
+</section>
+
+<section id="tech">
+  <h2>Современные технологии и анализ онлайн-обучения</h2>
+
+  <figure class="section-image">
+    <img src="https://images.unsplash.com/photo-1584697964403-bd5c4c71f39d" alt="Онлайн платформы">
+    <figcaption>Цифровые платформы и онлайн-сервисы</figcaption>
+  </figure>
+
+  <p>
+    Современное онлайн обучение использует широкий спектр цифровых инструментов,
+    обеспечивающих эффективную организацию учебного процесса.
+  </p>
+
+  <ul>
+    <li>Сервисы видеосвязи и мессенджеры</li>
+    <li>Образовательные платформы и электронные школы</li>
+    <li>Использование искусственного интеллекта</li>
+  </ul>
+</section>
+
+<section id="proscons" class="dark">
+  <h2>Преимущества и недостатки онлайн-обучения</h2>
+
+  <figure class="section-image">
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3" alt="Преимущества и недостатки">
+    <figcaption>Плюсы и минусы дистанционного формата</figcaption>
+  </figure>
+
+  <h3>Преимущества</h3>
+  <ul>
+    <li>Гибкость обучения</li>
+    <li>Индивидуальный темп</li>
+    <li>Доступность образования</li>
+    <li>Экономия времени</li>
+    <li>Широкий выбор программ</li>
+  </ul>
+
+  <div class="divider"></div>
+
+  <h3>Недостатки</h3>
+  <ul>
+    <li>Требуется высокая самодисциплина</li>
+    <li>Зависимость от интернета</li>
+    <li>Недостаток живого общения</li>
+    <li>Сложность контроля качества</li>
+  </ul>
+</section>
+
+<section id="conclusion">
+  <h2>Вывод</h2>
+  <p>
+    Онлайн обучение является важной частью современной системы образования.
+    Наиболее перспективным направлением является интеграция онлайн и традиционных форм обучения.
+  </p>
+</section>
+
+<footer>
+  Индивидуальный проект «Онлайн обучение»
+</footer>
+
+</body>
+</html>
